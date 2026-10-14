@@ -11,7 +11,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/better-static-sites/better-static-sites.github.io.git",
-    "directory": "astro-better-docs-sidebar"
+    "directory": "lib/docs-sidebar"
   },
   "homepage": "https://better-static-sites.github.io",
   "bugs": {
@@ -23,16 +23,15 @@
     "./SidebarItem.astro": "./SidebarItem.astro"
   },
   "files": [
-    "*.astro",
-    "tree.js"
+    "*.astro"
   ],
+  "scripts": {
+    "test": "node --test test/"
+  },
   "dependencies": {
     "marked": "^17.0.0"
   },
   "peerDependencies": {
     "astro": ">=4.0.0"
-  },
-  "scripts": {
-    "test": "node --test test/"
   }
 }
